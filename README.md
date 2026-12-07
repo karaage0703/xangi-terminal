@@ -2,6 +2,10 @@
 
 PC・スマホのブラウザから、サーバーのbashを使うターミナルです。自然言語でコマンドを提案し、解説・実環境での結果確認を確認できます。
 
+<p>
+  <img src="docs/images/xangi-terminal-cover.png" width="640" alt="xangi-terminalのカバー画像。シェルのプロンプトアイコンとタブ付きターミナルのイラスト">
+</p>
+
 ## 主な機能
 
 - Enterで直接実行。履歴・補完・Ctrl+C・対話入力・再接続に対応
