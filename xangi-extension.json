@@ -2,8 +2,9 @@
   "schemaVersion": 2,
   "id": "xangi-terminal",
   "displayName": "xangi-terminal",
+  "icon": "assets/icon.svg",
   "description": "自然言語とシェルで操作するターミナルを開く",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "entrypoint": "scripts/xangi-extension",
   "runtime": {
     "kind": "managed-http"
